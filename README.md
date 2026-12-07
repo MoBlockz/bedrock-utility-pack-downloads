@@ -6,9 +6,9 @@ Fly, bridge, climb and light up the dark. **Skybound Toolkit** is a family-frien
 
 ## Download
 
-**[Download Skybound Toolkit 1.16.5 (.mcaddon)](https://github.com/Reality-Realms/bedrock-utility-pack-downloads/releases/download/v1.16.5/Skybound-Toolkit-v1.16.5.mcaddon)**
+**[Download Skybound Toolkit 1.17.0 (.mcaddon)](https://github.com/MoBlockz/bedrock-utility-pack-downloads/releases/download/v1.17.0/Skybound-Toolkit-v1.17.0.mcaddon)**
 
-All files: [Releases](https://github.com/Reality-Realms/bedrock-utility-pack-downloads/releases)
+All files: [Releases](https://github.com/MoBlockz/bedrock-utility-pack-downloads/releases)
 
 > **Test candidate.** It passes automated checks but has not been fully tested in Minecraft on every device. Back up your world first.
 
@@ -16,9 +16,9 @@ All files: [Releases](https://github.com/Reality-Realms/bedrock-utility-pack-dow
 
 1. Back up your world.
 2. Download the `.mcaddon` file and open it. Minecraft imports both packs.
-3. In your world settings, activate **Skybound Toolkit 1.16.5** and its matching **Resources** pack. Remove any older "Bedrock Utility Pack" pair.
-4. Enable Beta APIs / scripting if Minecraft asks.
-5. In game, type `/sky:menu`. Open a category and tap a utility to switch it ON or OFF. Use `/sky:off` to stop everything, and `/sky:menustyle` to switch between the full-screen and classic menu.
+3. In your world settings, activate **Skybound Toolkit 1.17.0** and its matching **Resources** pack. Remove any older "Bedrock Utility Pack" or Skybound Toolkit pair.
+4. No Beta APIs or cheats are needed (Minecraft Bedrock 26.60 or newer).
+5. In game, tap the white **M** item (or type `/sky:menu`). Open a category and tap a utility to switch it ON or OFF. Use `/sky:off` to stop everything, and `/sky:menustyle` to switch between the full-screen and classic menu.
 
 ## Safety and privacy
 
@@ -28,6 +28,6 @@ All files: [Releases](https://github.com/Reality-Realms/bedrock-utility-pack-dow
 
 ## Checksum
 
-SHA-256 of the `.mcaddon`: `82B72EC28AB1DBC788376A6D3FF9AC03F4D7877A886E56F9DCA21E4E7FF636E8`
+SHA-256 of the `.mcaddon`: `B09F49F353E0A6F39A3CB3F6FC8664A043ACD9387C06AC48E67F277E6A052BA7`
 
 Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.
